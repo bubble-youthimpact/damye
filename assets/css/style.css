@@ -511,6 +511,9 @@ body.modal-open { overflow: hidden; }
 .rp-pages { position: absolute; inset: 0; overflow-y: auto; padding: 16px; -webkit-overflow-scrolling: touch; }
 .rp-pages canvas { display: block; margin: 0 auto 16px; background: #fff; border-radius: 4px; box-shadow: 0 4px 16px rgba(19, 29, 26, .12); }
 .rp-pages canvas:last-child { margin-bottom: 0; }
+.rp-page { margin: 0 auto 16px; background: #fff; border-radius: 4px; overflow: hidden; box-shadow: 0 4px 16px rgba(19, 29, 26, .12); }
+.rp-page:last-child { margin-bottom: 0; }
+.rp-pages .rp-page canvas { margin: 0; border-radius: 0; box-shadow: none; }
 .rp-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .rp-loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--muted); pointer-events: none; }
 .rp-loading::before { content: ""; width: 18px; height: 18px; border-radius: 50%; border: 2px solid #d6e7e1; border-top-color: var(--mint-deep); animation: rpSpin .8s linear infinite; }
@@ -744,6 +747,15 @@ body.modal-open { overflow: hidden; }
 .hood-list a:hover { color: var(--mint); }
 .hood-list small { color: rgba(255,255,255,.5); font-size: .85rem; white-space: nowrap; }
 
+.book-list { list-style: none; margin: 0; padding: 12px 28px 20px; columns: 3; column-gap: 36px; border: 1px solid rgba(255,255,255,.14); border-radius: 18px; background: rgba(255,255,255,.03); }
+.book-list li { break-inside: avoid; border-bottom: 1px solid rgba(255,255,255,.1); }
+.book-list a { display: flex; align-items: baseline; gap: 12px; padding: 11px 0; font-size: .96rem; }
+.book-list a:hover { color: var(--mint); }
+.book-list b { flex: none; width: 1.6em; font-size: .85rem; font-weight: 700; color: var(--mint); font-variant-numeric: tabular-nums; }
+.book-list span { flex: 1; min-width: 0; }
+.book-list small { color: rgba(255,255,255,.5); font-size: .85rem; white-space: nowrap; }
+@media (max-width: 900px) { .book-list { columns: 2; } }
+@media (max-width: 600px) { .book-list { columns: 1; padding: 6px 20px 14px; } }
 .peek-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
 .peek {
   display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; cursor: zoom-in;
