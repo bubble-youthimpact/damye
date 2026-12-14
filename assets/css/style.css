@@ -729,7 +729,7 @@ body.modal-open { overflow: hidden; }
 
 .book-section-sub { max-width: 640px; color: #333; font-size: 1.05rem; line-height: 1.6; margin: -8px 0 36px; }
 .section-dark .book-section-sub { color: rgba(255,255,255,.78); }
-.entry-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.entry-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .entry-card { background: #fff; border: 1px solid #ecebe6; border-radius: 18px; padding: 26px 24px 28px; }
 .entry-card .feature-icon { margin: 0 0 22px; width: 54px; height: 54px; }
 .entry-card .feature-icon .icon { width: 28px; height: 28px; }
